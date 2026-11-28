@@ -1,0 +1,10 @@
+{
+  "name": "gtm-tool-finder-sheets",
+  "description": "Google Sheets custom functions (Apps Script) to search the OneGTMLab GTM tool directory",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
